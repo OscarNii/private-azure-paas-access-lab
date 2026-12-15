@@ -1,0 +1,7 @@
+*.zip
+*.log
+.DS_Store
+.vscode/
+*.pfx
+*.pem
+*.key
